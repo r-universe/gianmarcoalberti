@@ -26,6 +26,9 @@
 [submodule "movecost"]
 	path = movecost
 	url = https://github.com/cran/movecost
+[submodule "sightlines"]
+	path = sightlines
+	url = https://github.com/cran/sightlines
 [submodule "stratastats"]
 	path = stratastats
 	url = https://github.com/cran/stratastats
